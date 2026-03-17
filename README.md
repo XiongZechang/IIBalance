@@ -1,4 +1,4 @@
-# IIBalance for ICME 2026
+# IIBalance
 
 ## Overview
 This repository provides the ICME 2026 code implementation of **"Beyond Forced Modality Balance: Intrinsic Information Budgets for Multimodal Learning"**.
