@@ -1,0 +1,20 @@
+name: iibalance-cremad
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - ffmpeg
+  - git
+  - git-lfs
+  - pip:
+      - numpy>=1.26
+      - pandas>=2.2
+      - pyyaml>=6.0
+      - scikit-learn>=1.4
+      - opencv-python>=4.9
+      - facenet-pytorch>=2.6
+      - pillow>=10.2
+      - tqdm>=4.66
+      - tensorboard>=2.16
+      - pytest>=8.0

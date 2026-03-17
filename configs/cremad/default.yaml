@@ -1,0 +1,23 @@
+manifest: data/cache/cremad/manifests/cremad_manifest.csv
+iib_prior: artifacts/iib_prior.json
+audio_checkpoint: artifacts/unimodal_audio/best_audio.pt
+video_checkpoint: artifacts/unimodal_video/best_video.pt
+output_dir: artifacts/iibalance
+model:
+  embed_dim: 256
+  n_mels: 64
+  clip_frames: 16
+  max_audio_frames: null
+  video_pretrained: true
+train:
+  epochs: 50
+  batch_size: 32
+  num_workers: 4
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  warmup_epochs: 3
+  seed: 3407
+  gamma: 0.5
+  tau_p: 0.5
+  lambda_start: 1.0
+  rho: 0.9

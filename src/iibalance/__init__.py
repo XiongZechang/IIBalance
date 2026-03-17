@@ -1,0 +1,3 @@
+from .constants import CREMAD_EMOTION_TO_ID, ID_TO_CREMAD_EMOTION
+
+__all__ = ["CREMAD_EMOTION_TO_ID", "ID_TO_CREMAD_EMOTION"]
